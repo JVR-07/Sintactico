@@ -1,0 +1,76 @@
+// 1. DECLARACION_VAR
+let contador = 10;
+string mensaje = "Hola mundo";
+
+// 2. ASIGNACION_VAR
+contador = 5;
+
+// 3. IMPRESION_SIMPLE
+print("Hola desde el archivo!");
+
+// 4. CONDICIONAL_SI
+if (contador > 0) {
+  string mensaje = "Hola mundo";
+  print(contador);
+};
+
+// 5. CICLO_MIENTRAS
+while (contador > 10) {
+  contador = 0;
+  print(contador);
+};
+
+// 6. DEFINIR_ARREGLO
+array miArray = [valor1, valor2, valor3];
+
+// 7. RETORNAR_VALOR
+return contador + 1;
+
+// 8. IMPORTAR_BIBLIOTECA
+import variable as variable;
+
+// 9. INTENTA_ATRAPA
+try {} catch(){};
+
+// 10. EXPORTAR_FUNCION
+export use miFuncion;
+
+
+// 1. LECTURA_DATOS
+read => unValor;
+
+// 2. SELECCION_MULTIPLE
+switch (contador) {
+  case 1 => { print("Es uno"); }
+  default => { print("Es otro valor"); }
+};
+
+// 3. CICLO_HASTA
+loop {
+  print("Este es un bucle 'loop-until'");
+} until (contador == 0);
+
+// 4. DEFINIR_FUNCION
+function miFuncion(a, b) : int {
+  print("¡Función definida!");
+}
+
+// 5. LLAMAR_FUNCION
+use miFuncion(1, "argumento");
+
+// 6. DEFINIR_CLASE
+class NombreClase -> extends {
+  
+} : fields { bloque } : methods;
+
+// 7. TUBERIA_DATOS
+|> let miTuberia = 10 |> use miFunicion(parametros) |> use miFunicion(parametros);
+
+// 8. OPERACION_UNARIA
+++miVariable;
+
+// 9. OPERACION_TERNARIA
+? condicion -> {bloque} : {bloque}
+
+// 10. Intercambio
+swap mivariable <=> mivariable2;
