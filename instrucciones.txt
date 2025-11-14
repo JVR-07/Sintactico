@@ -1,76 +1,121 @@
+// ----- EXISTENTES -----
+
 // 1. DECLARACION_VAR
 let contador = 10;
 string mensaje = "Hola mundo";
 
 // 2. ASIGNACION_VAR
-contador = 5;
+contador = -5;
 
 // 3. IMPRESION_SIMPLE
-print("Hola desde el archivo!");
+print("Imprimiendo!");
 
 // 4. CONDICIONAL_SI
 if (contador > 0) {
-  string mensaje = "Hola mundo";
-  print(contador);
+    let x = 1;
+    x = 2;
+    print(x);
 };
 
 // 5. CICLO_MIENTRAS
-while (contador > 10) {
-  contador = 0;
-  print(contador);
+while (contador != 0) {
+    contador = 0;
+    let c = "ciclo";
+    print(c);
 };
 
 // 6. DEFINIR_ARREGLO
-array miArray = [valor1, valor2, valor3];
+array miArray = [-1.5, 0, 10];
 
 // 7. RETORNAR_VALOR
-return contador + 1;
+return contador + 10;
 
 // 8. IMPORTAR_BIBLIOTECA
-import variable as variable;
+import std.io as stdio;
 
 // 9. INTENTA_ATRAPA
-try {} catch(){};
+try {
+    let t = 1;
+    print(t);
+    t = 2;
+    print(t);
+} catch() {
+    let c = "capturado";
+    print(c);
+};
 
 // 10. EXPORTAR_FUNCION
 export use miFuncion;
 
+// ----- NUEVAS -----
 
-// 1. LECTURA_DATOS
-read => unValor;
+// 11. LECTURA_DATOS
+read => valor_leido;
 
-// 2. SELECCION_MULTIPLE
-switch (contador) {
-  case 1 => { print("Es uno"); }
-  default => { print("Es otro valor"); }
+// 12. SELECCION_MULTIPLE
+switch (valor_leido) {
+    case -1 => {
+        let s = "seleccion 1";
+        print(s);
+        read => s;
+        print(s);
+    }
+    default => {
+        let d = "default";
+        print(d);
+        ++contador;
+    }
 };
 
-// 3. CICLO_HASTA
+// 13. CICLO_HASTA
+let i = 3;
 loop {
-  print("Este es un bucle 'loop-until'");
-} until (contador == 0);
+    print(i);
+    let temp = 1;
+    temp = 0;
+    print(temp);
+} until (i < 1);
 
-// 4. DEFINIR_FUNCION
+// 14. LLAMAR_FUNCION
+use miFuncion(1, 2.5);
+
+// 15. DEFINIR_FUNCION
 function miFuncion(a, b) : int {
-  print("¡Función definida!");
-}
+    let v = 1;
+    print(a);
+    v = 2;
+    print(v);
+    return a;
+};
 
-// 5. LLAMAR_FUNCION
-use miFuncion(1, "argumento");
+// 16. DEFINIR_CLASE
+class MiClase -> extends {
+    let attr = -5;
+    print(attr);
+} : fields {
+    let campo = "privado";
+    print(campo);
+    let val = 1;
+} : methods;
 
-// 6. DEFINIR_CLASE
-class NombreClase -> extends {
-  
-} : fields { bloque } : methods;
+// 17. TUBERIA_DATOS (usa LLAMADA_INTERNA)
+|> let pipe_val = 10 |> use miFuncion(pipe_val, 5) |> use miFuncion(pipe_val, 2);
 
-// 7. TUBERIA_DATOS
-|> let miTuberia = 10 |> use miFunicion(parametros) |> use miFunicion(parametros);
+// 18. OPERACION_UNARIA
+++contador;
 
-// 8. OPERACION_UNARIA
-++miVariable;
+// 19. OPERACION_TERNARIA
+?: contador > 0 -> {
+    let t = 1;
+    print("Verdadero");
+    t = 2;
+    print(t);
+} : {
+    let f = 0;
+    print("Falso");
+    f = 1;
+    print(f);
+};
 
-// 9. OPERACION_TERNARIA
-? condicion -> {bloque} : {bloque}
-
-// 10. Intercambio
-swap mivariable <=> mivariable2;
+// 20. INTERCAMBIO
+swap contador <=> valor_leido;
